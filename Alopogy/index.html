@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Alopogy 🌸</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 1 · LOADING SCREEN                                       -->
+  <!-- ============================================================ -->
+  <section id="page-loading" class="page active">
+    <div class="loading-container">
+      <p id="loading-label" class="loading-label">Initializing...</p>
+      <div class="loading-bar-wrap" id="loading-bar-wrap">
+        <div class="loading-bar-fill" id="loading-bar-fill"></div>
+      </div>
+      <div id="terminal-lines" class="terminal-lines"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 2 · AUTHENTICATION                                       -->
+  <!-- ============================================================ -->
+  <section id="page-auth" class="page">
+    <div class="auth-container">
+      <h1 class="auth-heading">Enter Password</h1>
+      <p class="auth-hint">Hint: Your Height 🤏</p>
+      <div class="input-row" id="input-row">
+        <input
+          id="password-input"
+          class="password-input"
+          type="number"
+          inputmode="numeric"
+          pattern="[0-9]*"
+          placeholder="0"
+          min="0"
+          max="9"
+          maxlength="2"
+          autocomplete="off"
+        />
+        <span class="unit-label">ft</span>
+      </div>
+      <div id="auth-error" class="auth-error hidden">
+        <p class="error-title">Wrong Password</p>
+        <p class="error-sub">BIG dreams, small height 🥀</p>
+      </div>
+      <button class="btn-primary" id="auth-submit">Submit</button>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 3 · VERIFICATION                                         -->
+  <!-- ============================================================ -->
+  <section id="page-verify" class="page">
+    <div class="verify-container">
+      <div id="verify-lines" class="verify-lines"></div>
+      <div id="access-granted-banner" class="access-granted-banner hidden">
+        <p class="access-granted-text">ACCESS GRANTED</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 4 · SCORPIO TRANSITION                                   -->
+  <!-- ============================================================ -->
+  <section id="page-scorpio" class="page">
+    <div class="scorpio-scene" id="scorpio-scene">
+      <div class="scorpio-car" id="scorpio-car">
+        <img src="scorpio.png" alt="Scorpio Car" class="scorpio-img" id="scorpio-img" />
+        <div class="wheel front-wheel" id="wheel-front"></div>
+        <div class="wheel rear-wheel" id="wheel-rear"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 5 · QUESTION                                             -->
+  <!-- ============================================================ -->
+  <section id="page-question" class="page">
+    <div class="question-container">
+      <h2 class="question-text">What do you think I did in the two days when we were not talking?</h2>
+      <div class="question-mark">?</div>
+      <div class="choice-buttons">
+        <button class="choice-btn" id="btn-choice-1">
+          I was very happy,<br/>I was having fun that no one is there to bother me<br/>and Dancing
+        </button>
+        <button class="choice-btn" id="btn-choice-2">
+          I was very sad<br/>and crying<br/>and very sad
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 6A · CHOICE 1 RESPONSE                                   -->
+  <!-- ============================================================ -->
+  <section id="page-6a" class="page">
+    <div class="response-container">
+      <p class="response-text">HAWW Ardhya tumhe main itna kharab lagta hu HAWW HAWWWWWWWWWWW very bad very very very bad like HAWWWWWW</p>
+      <button class="btn-anyways" id="btn-anyways-1">Anyways →</button>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 6B · CHOICE 2 RESPONSE                                   -->
+  <!-- ============================================================ -->
+  <section id="page-6b" class="page">
+    <div class="response-container">
+      <p class="response-text">Yessss ur right. Main pure din bass ro rha tha like crawzy wala. Maine itna roya, itna roya, itna roya na, ki itne saare tears nikalne ke karan mughe dehydration ho gya tha🥀</p>
+      <button class="btn-anyways" id="btn-anyways-2">Anyways →</button>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- FINAL PAGE · ENVELOPE + LETTER                                -->
+  <!-- ============================================================ -->
+  <section id="page-final" class="page">
+    <div class="final-container">
+      <h2 class="final-heading">Sorry.</h2>
+       <h5>I hope handwriting smjh aa jaye🐣</h5>
+      <div class="envelope-scene" id="envelope-scene">
+        <!-- Envelope body -->
+        <div class="envelope" id="envelope">
+          <div class="envelope-body">
+            <!-- flap -->
+            <div class="envelope-flap" id="envelope-flap"></div>
+            <!-- front -->
+            <div class="envelope-front">
+              <div class="envelope-seal" id="envelope-seal">🌸</div>
+            </div>
+          </div>
+          <!-- Letter slides out -->
+          <div class="letter-wrap" id="letter-wrap">
+            <div class="letter-card" id="letter-card">
+              <img src="handwritten_letter.png" alt="Handwritten Letter" class="letter-img" id="letter-img" />
+              <img src="sorry_card.png" alt="Sorry Card" class="sorry-card-img" id="sorry-card-img" />
+            </div>
+          </div>
+        </div>
+        <p class="envelope-hint" id="envelope-hint">Click to open 💌</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
